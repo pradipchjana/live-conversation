@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f2">
+<title>Live Conversation · Speak with confidence</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body><main>
+<header><span class="badge">CONVERSATION COACH</span><h1>Find the words<br>while you talk.</h1><p>Understand their words. Read your next line. Speak it yourself.</p></header>
+<section class="panel" aria-label="Conversation settings">
+  <label for="goal">What do you want to achieve?</label>
+  <textarea id="goal" maxlength="500" rows="2">Buy three cinema tickets. Check the total price before agreeing.</textarea>
+  <div class="settings">
+    <div><label for="locale">They speak</label><select id="locale"></select></div>
+    <div><label for="mode">Mode</label><select id="mode"><option value="demo">Ticket demo</option><option value="live">Live conversation</option></select></div>
+  </div>
+  <p id="privacy" class="helper">The ticket demo uses sample lines and never turns on the microphone.</p>
+  <button id="listen" class="primary" type="button" hidden>Start listening</button>
+  <button id="demo" class="primary" type="button">Play sample turn 1 of 3</button>
+  <button id="reset" class="quiet" type="button">Clear conversation</button>
+  <p id="status" class="helper" role="status"></p>
+</section>
+<section class="panel" aria-label="Conversation" aria-live="polite">
+  <p class="eyebrow">THEY SAID · ENGLISH</p>
+  <p id="heard" class="heard">Their words will appear here.</p>
+  <p id="partial" class="helper"></p>
+  <div class="reply"><p class="eyebrow">YOU CAN SAY · ENGLISH LETTERS</p>
+  <p id="roman" class="roman">Your next line goes here.</p>
+  <p id="meaning" class="helper">The English meaning will appear below the suggested line.</p></div>
+  <details id="log" hidden><summary>Earlier turns</summary><ol id="history"></ol></details>
+</section>
+<form id="manual" class="panel" hidden><label for="transcript">Or paste what they said</label>
+  <textarea id="transcript" maxlength="1800" rows="2" placeholder="Paste an utterance in their language"></textarea>
+  <button type="submit" class="quiet">Suggest a reply</button>
+</form>
+<footer>English is your reading language. You choose what to say.</footer>
+</main></body></html>

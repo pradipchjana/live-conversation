@@ -1,0 +1,6 @@
+{
+  "name":"live-conversation","version":"0.1.0","private":true,"type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{"start":"node --env-file-if-exists=.env server.js","test":"node --test"},
+  "dependencies":{"microsoft-cognitiveservices-speech-sdk":"1.47.0"}
+}
